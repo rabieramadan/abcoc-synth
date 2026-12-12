@@ -1,0 +1,4 @@
+# Core (generator + audit). Pillow must have Raqm support: run  python scripts/check_env.py
+numpy>=1.24
+opencv-python-headless>=4.8
+pillow>=10.0

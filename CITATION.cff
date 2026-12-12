@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use this generator or the ABCOC-Synth dataset, please cite it as below."
+title: "ABCOC-Synth: synthetic Arabic book-cover generator"
+version: "0.2.0"
+date-released: "2026-12-12"
+type: software
+authors:
+  - name: "The ABCOC-Synth authors"
+license: MIT
+repository-code: "https://github.com/rabieramadan/abcoc-synth"
+abstract: >-
+  Generator and near-copy audit for ABCOC-Synth, a dataset of 1,809 synthetic Arabic
+  book-cover images with exact ground truth for 14,141 text lines (Unicode text and
+  4-point polygons), rendered with 32 OFL Arabic fonts plus DejaVu Sans,
+  public-domain backgrounds and capture degradations. Layout, colour and typography
+  frequencies follow aggregate statistics of the ABCOC corpus; no ABCOC images or
+  titles are included.
+keywords:
+  - Arabic OCR
+  - book covers
+  - synthetic data
+  - text recognition
+  - text detection
+  - library cataloguing

@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+# PyCharm (shared run configurations are kept)
+.idea/*
+!.idea/runConfigurations/
+# outputs
+out/
+data/
+*.npz
+# large assets: distributed through the dataset DOI, not git
+generator/backgrounds/*.jpg
+audit/effb0_avg.onnx
+*.zip
+# OS
+.DS_Store
+Thumbs.db

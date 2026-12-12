@@ -1,0 +1,5 @@
+# Exact versions used to verify byte-identical regeneration of the v0.2 release (Python 3.13, Linux x86_64).
+# Other versions give the same labels but may give slightly different JPEG bytes.
+numpy==2.5.3
+opencv-python-headless==5.1.0
+pillow==13.0.0

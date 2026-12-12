@@ -1,0 +1,67 @@
+{
+ "n_real": 1809,
+ "n_synth": 1809,
+ "cosine_nn": {
+  "real_vs_real": {
+   "min": 0.3426,
+   "p01": 0.4684,
+   "median": 0.631,
+   "p99": 0.9306,
+   "max": 0.9491
+  },
+  "synth_vs_real": {
+   "min": 0.0852,
+   "p01": 0.2043,
+   "median": 0.5751,
+   "p99": 0.7908,
+   "max": 0.857
+  },
+  "synth_vs_synth": {
+   "min": 0.3124,
+   "p01": 0.4554,
+   "median": 0.7943,
+   "p99": 0.9284,
+   "max": 0.9544
+  }
+ },
+ "phash_hamming_nn": {
+  "real_vs_real": {
+   "min": 2.0,
+   "p01": 6.0,
+   "median": 16.0,
+   "p99": 20.0,
+   "max": 22.0
+  },
+  "synth_vs_real": {
+   "min": 4.0,
+   "p01": 8.0,
+   "median": 18.0,
+   "p99": 20.0,
+   "max": 22.0
+  }
+ },
+ "threshold_cosine_p999_real_real": 0.945,
+ "cosine_p99_real_real": 0.9306,
+ "phash_threshold_p01_real_real": 6.0,
+ "phash_counts_within_bits": {
+  "4": {
+   "synth_vs_real": 1,
+   "real_vs_real": 11
+  },
+  "6": {
+   "synth_vs_real": 5,
+   "real_vs_real": 25
+  },
+  "8": {
+   "synth_vs_real": 24,
+   "real_vs_real": 49
+  },
+  "10": {
+   "synth_vs_real": 58,
+   "real_vs_real": 104
+  }
+ },
+ "n_flagged": 0,
+ "flagged": [],
+ "frac_synth_closer_than_median_real_pair": 0.3483
+}
